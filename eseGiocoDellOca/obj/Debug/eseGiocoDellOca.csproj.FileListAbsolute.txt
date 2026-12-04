@@ -1,0 +1,7 @@
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\obj\Debug\eseGiocoDellOca.csproj.AssemblyReference.cache
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\obj\Debug\eseGiocoDellOca.csproj.CoreCompileInputs.cache
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\bin\Debug\eseGiocoDellOca.exe.config
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\bin\Debug\eseGiocoDellOca.exe
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\bin\Debug\eseGiocoDellOca.pdb
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\obj\Debug\eseGiocoDellOca.exe
+C:\Users\signo\Desktop\Scuola\ClasseQuarta\Informatica\C#\eseAvalonia8_console_091226\eseGiocoDellOca\obj\Debug\eseGiocoDellOca.pdb
